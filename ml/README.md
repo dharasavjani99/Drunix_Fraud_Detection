@@ -1,0 +1,1 @@
+`python ml/train.py` trains and saves `model/fraud_model.pkl`; `python ml/evaluate.py` reports hold-out metrics and feature importances. Run from the repo root with the backend dependencies installed. Preprocessing lives in `backend/app/ml/preprocessing.py`.
