@@ -133,7 +133,7 @@ curl -X POST localhost:8000/api/fraud/analyze \
        "location_change":true,"device_change":true,"transaction_frequency":6}'
 ```
 
-## Demo Credentials (seed data only)
+## Demo Credentials 
 
 | Role | Email | Password |
 |---|---|---|
@@ -141,10 +141,6 @@ curl -X POST localhost:8000/api/fraud/analyze \
 | User | user1@drunix.test | User@12345 |
 
 Change or remove these for anything beyond a local demo.
-
-## Screenshots
-
-_Add screenshots here: dashboard, analyze result, alerts, admin._
 
 ## Future Improvements
 
